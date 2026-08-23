@@ -1,0 +1,33 @@
+{
+  "name": "minesweeper-probability-solver",
+  "version": "1.0.0",
+  "description": "Exact per-cell mine probabilities for any minesweeper position, with global mine-count weighting. Zero dependencies.",
+  "type": "module",
+  "main": "src/solver.js",
+  "exports": {
+    ".": "./src/solver.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node demo.mjs"
+  },
+  "keywords": [
+    "minesweeper",
+    "solver",
+    "probability",
+    "constraint-satisfaction",
+    "game",
+    "algorithm",
+    "zero-dependencies"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
